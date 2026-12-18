@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:42:00Z",
+  "generatedAt": "2026-12-18T14:12:54Z",
   "sourceCatalogVersion": 3,
   "bookCount": 89,
   "books": [
@@ -818,7 +818,10 @@
       "chapterCount": 5,
       "paragraphCount": 1451,
       "characterCount": 324753,
-      "wordCount": 61244
+      "wordCount": 61244,
+      "editionRevision": 1,
+      "editionProfile": "lexavox-curated-audiobook-v1",
+      "jsonSha256": "25bf2c0e21a84aa98a1c1725efd9ade59453006e14726776fd53bfe42e44348a"
     },
     {
       "id": "pg5657",
