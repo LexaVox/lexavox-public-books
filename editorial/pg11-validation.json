@@ -1,0 +1,143 @@
+{
+  "bookId": "pg11",
+  "sourceUrl": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+  "recordCount": 1067,
+  "beforeNarrated": 334,
+  "afterNarrated": 968,
+  "sourceRecordsAccountedFor": 1067,
+  "textRepairs": 60,
+  "beforeBodyChapters": 4,
+  "afterBodyChapters": 12,
+  "chapterComparisons": [
+    {
+      "chapter": 1,
+      "title": "Down the Rabbit-Hole",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2166,
+      "whitespaceAlignment": true,
+      "bodyRecords": 32,
+      "narratedRecords": 26,
+      "sourceWordSequenceSha256": "696636e8ff0167eafa4351f073fd0a4aee066526691c1ec7abeb7cc08897ddd5"
+    },
+    {
+      "chapter": 2,
+      "title": "The Pool of Tears",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2123,
+      "whitespaceAlignment": true,
+      "bodyRecords": 36,
+      "narratedRecords": 36,
+      "sourceWordSequenceSha256": "8abde7fc277762ef30bc0b2b6035c7d3041a42be99b4887567ec6bb8ba5f34d5"
+    },
+    {
+      "chapter": 3,
+      "title": "A Caucus-Race and a Long Tale",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 1711,
+      "whitespaceAlignment": true,
+      "bodyRecords": 93,
+      "narratedRecords": 93,
+      "sourceWordSequenceSha256": "061afd04f0e2863e8bad873640149583c3819ab824215b5b46dc142e1173f339"
+    },
+    {
+      "chapter": 4,
+      "title": "The Rabbit Sends in a Little Bill",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2668,
+      "whitespaceAlignment": true,
+      "bodyRecords": 44,
+      "narratedRecords": 44,
+      "sourceWordSequenceSha256": "67204ed8f4f09bd9bef53ee16bb387ed1b6920b5c30a3c17f55c266e11e292f4"
+    },
+    {
+      "chapter": 5,
+      "title": "Advice from a Caterpillar",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2176,
+      "whitespaceAlignment": true,
+      "bodyRecords": 104,
+      "narratedRecords": 101,
+      "sourceWordSequenceSha256": "b69587826e90a6667136068760bf11a0b719aaa83e02e912153e9069a770c7d3"
+    },
+    {
+      "chapter": 6,
+      "title": "Pig and Pepper",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2613,
+      "whitespaceAlignment": true,
+      "bodyRecords": 89,
+      "narratedRecords": 89,
+      "sourceWordSequenceSha256": "074ff2c5e5a6f0e3747286d0dac1019060769be264b97734f143a4d2fab69492"
+    },
+    {
+      "chapter": 7,
+      "title": "A Mad Tea-Party",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2315,
+      "whitespaceAlignment": true,
+      "bodyRecords": 110,
+      "narratedRecords": 110,
+      "sourceWordSequenceSha256": "a8916593af8eefb83f059d394f43c1774bf371021879e0e4731ea9e58b4f1c73"
+    },
+    {
+      "chapter": 8,
+      "title": "The Queen’s Croquet-Ground",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2500,
+      "whitespaceAlignment": true,
+      "bodyRecords": 73,
+      "narratedRecords": 73,
+      "sourceWordSequenceSha256": "da299a00954b65bfe4326abf8630263a6713dd56c5b49b0259f5ea4e05d0f590"
+    },
+    {
+      "chapter": 9,
+      "title": "The Mock Turtle’s Story",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2298,
+      "whitespaceAlignment": true,
+      "bodyRecords": 94,
+      "narratedRecords": 94,
+      "sourceWordSequenceSha256": "9fa5d608440730cac788a725256fb12aad726194f1e7192d310e2c0e81824b85"
+    },
+    {
+      "chapter": 10,
+      "title": "The Lobster Quadrille",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2055,
+      "whitespaceAlignment": true,
+      "bodyRecords": 129,
+      "narratedRecords": 129,
+      "sourceWordSequenceSha256": "79577ca54c49a231e3f6d1fae324a9b63f91e7ca6c95e9f86d1089bb68e3ef87"
+    },
+    {
+      "chapter": 11,
+      "title": "Who Stole the Tarts?",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 1903,
+      "whitespaceAlignment": true,
+      "bodyRecords": 79,
+      "narratedRecords": 79,
+      "sourceWordSequenceSha256": "85cec2aca4a01ad029839962d38e3df19bf8443bc98eb3294eea2948db69ca8b"
+    },
+    {
+      "chapter": 12,
+      "title": "Alice’s Evidence",
+      "wordSequenceMatchesSource": true,
+      "wordCount": 2135,
+      "whitespaceAlignment": false,
+      "bodyRecords": 92,
+      "narratedRecords": 92,
+      "sourceWordSequenceSha256": "2e155881a1cca07409be9a11d5421c162aab6c39d69252461d5a39005300b2cd"
+    }
+  ],
+  "narrationModes": {
+    "skip": 96,
+    "read": 968,
+    "pause": 3
+  },
+  "integrity": {
+    "sha256": "e7cc25fb9380b37ca5847b695fcb9687d0dc80e6c4c2e2bafe0142535ad176fb",
+    "characterCount": 163534,
+    "wordCount": 29698
+  }
+}

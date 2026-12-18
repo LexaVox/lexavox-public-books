@@ -478,6 +478,22 @@ def enrich_book(path: Path) -> dict:
     with open(path, encoding='utf-8-sig') as f:
         data = json.load(f)
 
+    # A curated edition has verified source order and intentional narration decisions.
+    # The heuristic enricher must not reset its skips or replace its TTS overrides.
+    if data.get('edition', {}).get('profile') == 'lexavox-curated-audiobook-v1':
+        items = data.get('paragraphs', [])
+        print(f"  Preserving curated edition: {path.name}")
+        spoken = [p for p in items if not p.get('skip')]
+        return {
+            'total': len(items),
+            'skipped': len(items) - len(spoken),
+            'titled': sum(p.get('role') == 'title' for p in spoken),
+            'headings': sum(p.get('role') == 'heading' for p in spoken),
+            'paragraphs': sum(p.get('role') not in {'title', 'heading'} for p in spoken),
+            'tts_overrides': sum(bool(p.get('ttsText')) for p in spoken),
+            'tts_sentence_structured': sum(bool(p.get('ttsSentenceEnds')) for p in spoken),
+        }
+
     source = data.get('source')
     if isinstance(source, dict):
         for key in ('title', 'author', 'language', 'category', 'filename', 'relativePath'):

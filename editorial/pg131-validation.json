@@ -1,0 +1,37 @@
+{
+  "bookId": "pg131",
+  "sourceUrl": "https://www.gutenberg.org/cache/epub/131/pg131-images.html",
+  "sourceEdition": "Part One; Gutenberg update 2024-10-29",
+  "sourceRange": {
+    "firstLine": 17,
+    "lastLineInclusive": 2103
+  },
+  "sourceWordCount": 58695,
+  "sourceWordSequenceSha256": "3c725f7c6a59566f0e54794a3a874626524e57349d2b95deb49456360f6435ac",
+  "sourceWordSequenceMatches": true,
+  "recordCount": 1451,
+  "originalRecordsUnchanged": 1451,
+  "beforeNarrated": 1378,
+  "afterNarrated": 1349,
+  "speakerLabels": 625,
+  "scriptureCitations": 257,
+  "sectionMarkers": 405,
+  "verseRecords": 408,
+  "navigationEntries": 20,
+  "skipReasons": {
+    "sourceMetadata": 64,
+    "editorialNotes": 4,
+    "duplicateTitleOrAuthor": 4,
+    "marginalSummary": 19,
+    "footnote": 2,
+    "repeatedWebHeader": 1,
+    "navigation": 8
+  },
+  "narrationOverrides": 872,
+  "integrity": {
+    "sha256": "4308994c2a45c29641a987c7176497c106663a4c0563930186ec7f57156f0896",
+    "characterCount": 324753,
+    "wordCount": 61244
+  },
+  "jsonSha256": "25bf2c0e21a84aa98a1c1725efd9ade59453006e14726776fd53bfe42e44348a"
+}
