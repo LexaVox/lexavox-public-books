@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-04-07T15:01:45.883860Z",
+  "generatedAt": "2026-12-18T13:42:00Z",
   "sourceCatalogVersion": 3,
   "bookCount": 89,
   "books": [
@@ -58,11 +58,11 @@
       "category": "children",
       "epubPath": "children/alice_s_adventures_in_wonderland_by_lewis_carroll.epub",
       "jsonPath": "json/children/alice_s_adventures_in_wonderland_by_lewis_carroll.json",
-      "sha256": "1ee44d5b948c7f415451bc698b8c42d93f43df59d09b2ced96e8c0340b7a1026",
+      "sha256": "e7cc25fb9380b37ca5847b695fcb9687d0dc80e6c4c2e2bafe0142535ad176fb",
       "chapterCount": 15,
       "paragraphCount": 1067,
-      "characterCount": 163608,
-      "wordCount": 29772
+      "characterCount": 163534,
+      "wordCount": 29698
     },
     {
       "id": "pg45",
